@@ -1,0 +1,11 @@
+//1.Crie três variáveis chamadas nome, idade e ativo. nome deve ser uma string, idade um number
+//2.Declare variáveis contendo os valores: string vazia, zero, null e undefined. Use typeof para printar os tipos 
+//3.Receba o valor '42' como string e converta para number. Depois tente converter 'abc' e observe
+//o resultado.
+//4. Crie duas variáveis numéricas e execute soma, subtração, multiplicação e divisão.
+//5. Crie expressões usando &&, || e ! com valores booleanos e não booleanos.
+//6. Crie uma variável idade e use if/else para verificar se é maior de idade.
+//7. Reescreva o exercício anterior usando operador ternário.
+//8. Crie uma variável diaSemana e use switch para exibir uma mensagem diferente.
+//9.Use um for para imprimir números de 1 a 10 e um while para fazer o mesmo.
+//10.Dentro de um loop, ignore números pares e pare a execução ao chegar no 7.
