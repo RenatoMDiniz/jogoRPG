@@ -1,16 +1,17 @@
 const Guerreiro = require('./Guerreiro');
 const Mago = require('./Mago');
 
-const guerreiro = new Guerreiro('Arthas');
-const mago = new Mago('Merlin');
+const guerreiro = new Guerreiro('Arthur'); // cria o personagem Guerreiro
+const mago = new Mago('Merlin'); // cria o personagem Mago
 
-// Preparação da batalha (FOR)
-console.log('⚔️ Preparando a batalha...');
-for (let i = 1; i <= 3; i++) {
+
+// laço for para mostrar mensagens de preparação da batalha (FOR)
+console.log('Preparando a batalha...');
+for (let i = 1; i <= 5; i++) {
     console.log(`Preparação ${i}...`);
 }
 
-console.log('\n🔥 A batalha começou!\n');
+console.log('\nA batalha começou!\n');
 
 guerreiro.gritoDeGuerra();
 mago.conjurarMagia();
@@ -27,10 +28,10 @@ while (guerreiro.estaVivo() && mago.estaVivo()) {
 }
 
 // Resultado final (IF / ELSE)
-console.log('\n🏁 Resultado da batalha:');
+console.log('\nResultado da batalha:');
 
 if (guerreiro.estaVivo()) {
-    console.log(`🏆 ${guerreiro.nome} venceu a batalha!`);
+    console.log(`${guerreiro.nome} venceu a batalha!`);
 } else {
-    console.log(`🏆 ${mago.nome} venceu a batalha!`);
+    console.log(`${mago.nome} venceu a batalha!`);
 }

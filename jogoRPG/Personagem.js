@@ -1,16 +1,16 @@
 class Personagem {
-    constructor(nome, vida, ataque) {
+    constructor(nome, vida, ataque) { //três atributos: nome, vida e ataque.
         this.nome = nome;
         this.vida = vida;
         this.ataque = ataque;
     }
 
-    atacar(alvo) {
+    atacar(alvo) { //métodos para atacar
         console.log(`${this.nome} ataca ${alvo.nome} causando ${this.ataque} de dano.`);
         alvo.receberDano(this.ataque);
     }
 
-    receberDano(dano) {
+    receberDano(dano) { //métodos para receber danos
         this.vida -= dano;
         if (this.vida < 0) {
             this.vida = 0;
@@ -18,7 +18,7 @@ class Personagem {
         console.log(`${this.nome} agora tem ${this.vida} de vida.`);
     }
 
-    estaVivo() {
+    estaVivo() { // verifica se o personagem ainda está vivo.
         return this.vida > 0;
     }
 }
